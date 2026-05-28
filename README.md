@@ -1,5 +1,7 @@
 # Robotics Course Workspace
 
+Final Grade: 18.3
+
 ## Overview
 
 This is a simple project where 2 robots, a Host and a Guest, follow a wall on their right. The Host, which leads the way, must stop if the Guest is too far away, only resuming movement when it gets closer to it.
