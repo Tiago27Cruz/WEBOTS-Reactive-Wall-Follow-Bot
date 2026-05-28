@@ -1,0 +1,310 @@
+#VRML_SIM R2023b utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/develop/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/develop/projects/robots/robotis/turtlebot/protos/TurtleBot3Burger.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/develop/projects/devices/robotis/protos/RobotisLds01.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/develop/projects/objects/floors/protos/Floor.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/develop/projects/appearances/protos/CementTiles.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/develop/projects/objects/apartment_structure/protos/Wall.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/develop/projects/appearances/protos/Roughcast.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/develop/projects/objects/paintings/protos/LandscapePainting.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/geometries/protos/Extrusion.proto"
+
+WorldInfo {
+  info [
+    "TurtleBot3 Burger simulation in a larger room with a tilde-shaped divider."
+  ]
+  title "ROS2 TurtleBot3 Burger Simulation - Tilde Room"
+  basicTimeStep 32
+}
+
+Viewpoint {
+  orientation -0.2878951570967451 -0.16506369377382343 0.9433293992651676 4.177335774513749
+  position 9.141595121588473 6.8923306199482335 6.8476210861955575
+  follow "TurtleBot3Burger:LDS-01"
+}
+
+TexturedBackground {
+  texture "empty_office"
+  skybox FALSE
+}
+
+Floor {
+  translation 7.5 2 0
+  name "floor(1)"
+  size 30 25
+  tileSize 2 2
+  appearance CementTiles {
+    textureTransform TextureTransform {
+      scale 0.6 0.6
+    }
+  }
+}
+
+
+Solid {
+  translation 8 0 2
+  children [
+    Shape {
+      appearance Roughcast { }
+      geometry Extrusion {
+        crossSection [
+          1 -2, 1 -2, 1 2, 1 2, 1 -2
+        ]
+        spine [
+          3 -1.29 0,
+          4 -0.8 0,
+          4.7 -0.5 0,
+          5.4 0 0,
+          5.8 1.5 0,
+          5 2.5 0,
+          4 2.8 0,
+          3 2.5 0,
+          2.3 1.5 0,
+          1.5 2.23 0,
+          1 2.7 0,
+          -1 3 0,
+          -2 1.5 0,
+          -2 0 0,
+          -1 -1 0,
+          0 -1 0,
+          1 -2 0,
+          2.9 -1.34 0
+        ]
+        creaseAngle 1.57
+      }
+    }
+  ]
+  boundingObject Shape {
+    geometry Extrusion {
+      crossSection [
+        1 -2, 1 -2, 1 2, 1 2, 1 -2
+      ]
+      spine [
+        3 -1.29 0,
+        4 -0.8 0,
+        4.7 -0.5 0,
+        5.4 0 0,
+        5.8 1.5 0,
+        5 2.5 0,
+        4 2.8 0,
+        3 2.5 0,
+        2.3 1.5 0,
+        1.5 2.23 0,
+        1 2.7 0,
+        -1 3 0,
+        -2 1.5 0,
+        -2 0 0,
+        -1 -1 0,
+        0 -1 0,
+        1 -2 0,
+        2.9 -1.34 0
+      ]
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+TurtleBot3Burger {
+    name "BurgerTurtleBot1"
+    translation 12.6095 -1.35 0
+    rotation 0.0016188 -0.00139548 0.999998 1.73032
+    controller "<extern>"
+    controllerArgs [ "" ]
+    extensionSlot [
+        Solid { name "imu_link" }
+        InertialUnit { name "inertial_unit" }
+        RobotisLds01 { }
+    ]
+}
+TurtleBot3Burger {
+    name "BurgerTurtleBot2"
+    translation 8.41786 -1.4 0
+    rotation 0.0016188 -0.00139548 0.999998 1.73032
+    controller "<extern>"
+    controllerArgs [ "" ]
+    extensionSlot [
+        Solid { name "imu_link" }
+        InertialUnit { name "inertial_unit" }
+        RobotisLds01 { }
+    ]
+}

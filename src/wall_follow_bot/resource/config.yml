@@ -1,0 +1,18 @@
+num_robots: 2
+guest_robot:
+  x: 12.6095
+  y: -1.35
+
+host_robots:
+  host1:
+    x: 8.41786
+    y: -1.4
+  host2:
+    x: 13
+    y: 1.5
+
+robot_spawn_times:
+  - 0.0
+  - 15.0
+  - 15.0
+  - 25.0
